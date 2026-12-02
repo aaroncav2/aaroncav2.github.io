@@ -1,6 +1,6 @@
-# Four Apps, Four Ways to Learn and Create
+# Six Apps, Six Ways to Learn, Organize, and Create
 
-Free mobile apps by Aaron Cavanaugh: three games covering cybersecurity, military history, and project management, plus a music studio.
+Free mobile apps by Aaron Cavanaugh: three games covering cybersecurity, military history, and project management, plus a music studio, a qualitative research workspace, and a personal ledger app.
 
 **🙋 Looking for testers for the three games** Tap a game below, install it from Google Play, and try it out. Your feedback helps a lot. Thank you!
 
@@ -72,5 +72,39 @@ A spreadsheet-style music studio you can use to build beats and arrangements on 
 Music studio · Android · Free, supported by ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.gridwave)
+
+🗂️
+
+Research · Qualitative coding
+
+## Trelliq
+
+A mobile qualitative research workspace for coding documents, extracting text, and mapping connections.
+
+- Import PDFs, DOCX files, and images with built-in OCR, then highlight and code excerpts by line number
+- Explore relationships across your sources with interactive network mapping and document views
+- Includes auto-code on import, multi-step undo/redo, print previews, and a colorblind-friendly palette
+- Save and restore your work locally with JSON backups
+
+Research & productivity · Android · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=io.github.aaroncav2.trelliq)
+
+📒
+
+Finance · Personal ledger
+
+## LedgerPulse: Ledgers & Finance
+
+A straightforward personal ledger app for tracking transactions, balances, and everyday finances.
+
+- Organize separate ledgers for personal budgets, projects, or spending categories
+- Record income, expenses, and running balances in a clean mobile interface
+- Review transaction history at a glance without clutter or complex setup
+- Built for fast daily entry on Android
+
+Finance · Android · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=io.github.aaroncav2.ledgerpulse)
 
 The three games declare no data collected and no data shared with third parties. Project Pathways is an independent study aid and is not affiliated with PMI. STRIDE card prompts are adapted from Microsoft’s Elevation of Privilege game under CC BY 3.0 US.
