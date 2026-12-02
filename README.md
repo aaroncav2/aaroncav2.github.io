@@ -2,11 +2,9 @@
 
 Free mobile apps by Aaron Cavanaugh: three games covering cybersecurity, military history, and project management, plus a music studio, a qualitative research workspace, and a personal ledger app.
 
-**🙋 Looking for testers for the three games** Tap a game below, install it from Google Play, and try it out. Your feedback helps a lot. Thank you!
-
 🛡️
 
-Cybersecurity · Card gameTesters wanted
+Cybersecurity · Card game
 
 ## STRIDE Security Challenge
 
@@ -23,7 +21,7 @@ Educational · Rated 3+ · Works fully offline · Contains ads
 
 🗺️
 
-Strategy · Historical simulationTesters wanted
+Strategy · Historical simulation
 
 ## War Room: Ten Strategy Games
 
@@ -40,7 +38,7 @@ Strategy · Rated 3+ · Works offline · Light and dark themes · Contains ads
 
 📋
 
-Exam prep · Board gameTesters wanted
+Exam prep · Board game
 
 ## Project Pathways: Exam Prep
 
