@@ -1,6 +1,6 @@
-# Six Apps, Six Ways to Learn, Organize, and Create
+# Seven Apps, Seven Ways to Learn, Organize, and Create
 
-Free mobile apps by Aaron Cavanaugh: three games covering cybersecurity, military history, and project management, plus a music studio, a qualitative research workspace, and a personal ledger app.
+Free apps for Android and Windows by Aaron Cavanaugh: three games covering cybersecurity, military history, and project management, plus a music studio, a qualitative research workspace, a personal ledger app, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -60,16 +60,16 @@ Music · DAW studio
 
 ## GridWave
 
-A spreadsheet-style music studio you can use to build beats and arrangements on your phone.
+A spreadsheet-style music studio for building beats and arrangements on Android and Windows.
 
 - Arrangement view, Piano Roll, and Drum Machine for composing
 - Splitter, Sliced, and Bounced tabs for chopping and rendering audio
-- MIDI Identifier and Effects tools
-- Built for mobile, with progress saved in the app
+- MIDI Identifier and Effects tools, with progress saved in the app
+- Windows Store edition includes MIDI support and translations in the top ten world languages
 
-Music studio · Android · Free, supported by ads
+Music studio · Android & Windows
 
-[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.gridwave)
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.gridwave) · [View on Microsoft Store](https://apps.microsoft.com/detail/9N117PJD6SFM)
 
 🗂️
 
@@ -104,5 +104,22 @@ A straightforward personal ledger app for tracking transactions, balances, and e
 Finance · Android · Free, supported by ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=io.github.aaroncav2.ledgerpulse)
+
+🔐
+
+Cybersecurity · Blue team toolkit
+
+## Cobalt Vane
+
+Offline cybersecurity blue team tools in a standalone mobile workspace.
+
+- Built for offline defensive workflows, triage, and security analysis on Android
+- Includes tools for network and packet inspection, device checks, and code review
+- Organize findings locally with ATT&CK mapping and JSON/PDF exports
+- Features light, dark, and colorblind-friendly themes with built-in example drills
+
+Cybersecurity · Android · Works offline · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=io.github.aaroncav2.cobaltvane)
 
 The three games declare no data collected and no data shared with third parties. Project Pathways is an independent study aid and is not affiliated with PMI. STRIDE card prompts are adapted from Microsoft’s Elevation of Privilege game under CC BY 3.0 US.
