@@ -1,6 +1,6 @@
-# Seven Apps, Seven Ways to Learn, Organize, and Create
+# Nine Apps, Nine Ways to Learn, Organize, and Create
 
-Free apps for Android and Windows by Aaron Cavanaugh: three games covering cybersecurity, military history, and project management, plus a music studio, a qualitative research workspace, a personal ledger app, and a blue team cybersecurity toolkit.
+Free apps for Android and Windows by Aaron Cavanaugh: five games covering cybersecurity, military history, project management, flight simulation, and biblical strategy, plus a music studio, a qualitative research workspace, a personal ledger app, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -53,6 +53,39 @@ Turn project management study time into a game instead of dry flashcards.
 Educational · Rated 3+ · Short rounds for commutes and breaks · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.yourname.pmppathways)
+
+✈️
+
+Flight simulator · Action
+
+## Strike Horizon: Zero
+
+A planetary flight and combat simulator featuring multi-world missions and instrument-guided landings.
+
+- Fly missions across distinct worlds, including The Moon, Venus, Enceladus, Titan, Miller's Planet, TRAPPIST-1e, Proxima Centauri b, and LP 890-9c
+- Navigate with persistent RADAR, NAV, ATT/ILS, and SYS HUD overlays alongside real-time target info
+- Use one-tap AUTO-LAND recovery to safely bring your craft back to base
+- Adapt to unique planetary hazards, from Venus CO2 danger zones to dynamic atmospheric and surface conditions
+
+Simulation · Android · Works offline · Contains ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.strikehorizonzero)
+
+📜
+
+Strategy · Biblical simulation
+
+## Apocalypsis Command
+
+A strategic game based on the Book of Revelation in the Bible.
+
+- Command and plan your strategy across scenarios drawn from the events and themes of the Book of Revelation
+- Weigh tactical decisions and respond to shifting conditions as each stage unfolds
+- Built for focused solo play on Android
+
+Strategy · Android · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.apocalypsiscommand)
 
 🎹
 
