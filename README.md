@@ -1,4 +1,4 @@
-# Nine Apps, Nine Ways to Learn, Organize, and Create
+# Apps, Ways to Learn, Organize, and Create
 
 Free apps for Android and Windows by Aaron Cavanaugh: five games covering cybersecurity, military history, project management, flight simulation, and biblical strategy, plus a music studio, a qualitative research workspace, a personal ledger app, and a blue team cybersecurity toolkit.
 
@@ -58,12 +58,12 @@ Educational · Rated 3+ · Short rounds for commutes and breaks · Contains ads
 
 Flight simulator · Action
 
-## Strike Horizon: Zero
+## Horizon Vanguard 
 
 A planetary flight and combat simulator featuring multi-world missions and instrument-guided landings.
 
 - Fly missions across distinct worlds, including The Moon, Venus, Enceladus, Titan, Miller's Planet, TRAPPIST-1e, Proxima Centauri b, and LP 890-9c
-- Navigate with persistent RADAR, NAV, ATT/ILS, and SYS HUD overlays alongside real-time target info
+- Navigate with persistent RADAR, NAV, ATT/ILS, and overlays alongside real-time target info
 - Use one-tap AUTO-LAND recovery to safely bring your craft back to base
 - Adapt to unique planetary hazards, from Venus CO2 danger zones to dynamic atmospheric and surface conditions
 
