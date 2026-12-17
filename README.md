@@ -1,6 +1,6 @@
-# Ten Apps, Ten Ways to Learn, Organize, and Create
+# Eleven Apps, Eleven Ways to Learn, Organize, and Create
 
-Free apps for Android and Windows by Aaron Cavanaugh: six games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, and arcade monster shooting, plus a music studio, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
+Free apps for Android and Windows by Aaron Cavanaugh: six games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, and arcade monster shooting, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -120,6 +120,22 @@ A pocket music studio for building beats, arrangements, and remixes on Android a
 Music & Audio · Android & Windows · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.gridwave) · [View on Microsoft Store](https://apps.microsoft.com/detail/9N117PJD6SFM)
+
+🎛️
+
+Music & Audio · Electronic music
+
+## Tonequad
+
+A mobile electronic music and sound creation app built for hands-on experimentation on Android.
+
+- Designed for fast, tactile electronic music creation and sound design on the go
+- Clean, focused mobile workspace with unobtrusive bottom-only banner ads
+- Built for quick sessions and sketching ideas directly on your phone
+
+Music & Audio · Android · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.tonequad)
 
 🗂️
 
