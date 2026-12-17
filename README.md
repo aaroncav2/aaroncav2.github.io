@@ -46,7 +46,7 @@ Turn project management study time into a game instead of dry flashcards.
 
 - Race the computer around the board to 30 points, choosing your route each turn
 - Draw concept cards and roll dice events along the way
-- Browse and flip 159 built-in study cards, and revisit the ones you missed
+- Browse and flip over 500 built-in study cards, and revisit the ones you missed
 - Import your own card sets from a CSV file to study the material that matters to you
 - Built for certification candidates, working project managers, and students
 
