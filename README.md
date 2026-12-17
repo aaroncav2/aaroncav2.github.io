@@ -1,6 +1,6 @@
-# Apps, Ways to Learn, Organize, and Create
+# Ten Apps, Ten Ways to Learn, Organize, and Create
 
-Free apps for Android and Windows by Aaron Cavanaugh: five games covering cybersecurity, military history, project management, flight simulation, and biblical strategy, plus a music studio, a qualitative research workspace, a personal ledger app, and a blue team cybersecurity toolkit.
+Free apps for Android and Windows by Aaron Cavanaugh: six games covering cybersecurity, military history, project management, flight simulation, biblical strategy, and arcade monster shooting, plus a music studio, a qualitative research workspace, a personal ledger app, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -58,12 +58,12 @@ Educational · Rated 3+ · Short rounds for commutes and breaks · Contains ads
 
 Flight simulator · Action
 
-## Horizon Vanguard 
+## Strike Horizon: Zero
 
 A planetary flight and combat simulator featuring multi-world missions and instrument-guided landings.
 
 - Fly missions across distinct worlds, including The Moon, Venus, Enceladus, Titan, Miller's Planet, TRAPPIST-1e, Proxima Centauri b, and LP 890-9c
-- Navigate with persistent RADAR, NAV, ATT/ILS, and overlays alongside real-time target info
+- Navigate with persistent RADAR, NAV, ATT/ILS, and SYS HUD overlays alongside real-time target info
 - Use one-tap AUTO-LAND recovery to safely bring your craft back to base
 - Adapt to unique planetary hazards, from Venus CO2 danger zones to dynamic atmospheric and surface conditions
 
@@ -86,6 +86,22 @@ A strategic game based on the Book of Revelation in the Bible.
 Strategy · Android · Free, supported by ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.apocalypsiscommand)
+
+👾
+
+Arcade · 3D monster shooter
+
+## Monster Mayhem 3D
+
+A fast-paced 3D arcade shooter pitting you against waves of monsters across themed worlds.
+
+- Battle through themed worlds including Zombie Graveyard, Dino Jungle, Alien Invasion, Haunted Dollhouse, Bad Clown Carnival, and Mutant Machines
+- Face off against a wide roster of distinct monsters tailored to each environment
+- Built for quick, action-packed arcade sessions on Android
+
+Arcade · Android · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncavanaugh.monstermayhem3d)
 
 🎹
 
