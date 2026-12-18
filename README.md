@@ -1,6 +1,6 @@
-# Eleven Apps, Eleven Ways to Learn, Organize, and Create
+# Twelve Apps, Twelve Ways to Learn, Organize, and Create
 
-Free apps for Android and Windows by Aaron Cavanaugh: six games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, and arcade monster shooting, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
+Free apps for Android and Windows by Aaron Cavanaugh: seven games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, arcade monster shooting, and multi-perspective sci-fi tunnel racing, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -103,6 +103,23 @@ A fast-paced 3D arcade shooter pitting you against waves of monsters across them
 Arcade · Android · Free, supported by ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncavanaugh.monstermayhem3d)
+
+🌌
+
+Arcade · Sci-fi tunnel racer
+
+## Quantum Velocity
+
+An offline, multi-perspective sci-fi tunnel racer and shooter featuring interdimensional warps and time-rewind mechanics.
+
+- Switch perspectives on the fly between 1st-person, 2nd-person, 3rd-person, and a 2D hood/turret view
+- Jump through black holes and Stargates with voice-narrated universe-change callouts
+- Rewind the road to nail ramp timing and tight dodges
+- Unobstructed controls with zero bottom banner ads, no paywalls, and no IAP grind
+
+Arcade · Android · Works offline · Contains ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.quantumvelocity)
 
 🎹
 
