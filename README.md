@@ -1,6 +1,6 @@
-# Twelve Apps, Twelve Ways to Learn, Organize, and Create
+# Thirteen Apps, Thirteen Ways to Learn, Organize, and Create
 
-Free apps for Android and Windows by Aaron Cavanaugh: seven games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, arcade monster shooting, and multi-perspective sci-fi tunnel racing, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
+Free apps for Android and Windows by Aaron Cavanaugh: eight games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, arcade monster shooting, multi-perspective sci-fi tunnel racing, and one-tap space shooting, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -120,6 +120,23 @@ An offline, multi-perspective sci-fi tunnel racer and shooter featuring interdim
 Arcade · Android · Works offline · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.quantumvelocity)
+
+☄️
+
+Arcade · One-tap space shooter
+
+## Pulsar Breach
+
+A portrait-mode one-tap black-hole space shooter built around breaking a central core while dodging orbiting threats and bosses.
+
+- Blast through a central core as ships, shapes, and themed bosses emerge from the breach
+- Unlock a lower-left 180° flip control, grab timed 5× cannon pickups, and unleash hold-to-blast overdrive fire
+- Switch manually or shift automatically across multiple visual themes—from neon and chrome to punk and futuristic—each with 3D scrolling space backdrops and distinct audio
+- Play solo or jump into two-player AI rival and co-op modes
+
+Arcade · Android · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.pulsarbreach)
 
 🎹
 
