@@ -1,6 +1,6 @@
-# Thirteen Apps, Thirteen Ways to Learn, Organize, and Create
+# Fourteen Apps, Fourteen Ways to Learn, Organize, and Create
 
-Free apps for Android and Windows by Aaron Cavanaugh: eight games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, arcade monster shooting, multi-perspective sci-fi tunnel racing, and one-tap space shooting, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
+Free apps for Android and Windows by Aaron Cavanaugh: nine games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, arcade monster shooting, multi-perspective sci-fi tunnel racing, one-tap space shooting, and side-scrolling action-adventure, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -137,6 +137,22 @@ A portrait-mode one-tap black-hole space shooter built around breaking a central
 Arcade · Android · Free, supported by ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.pulsarbreach)
+
+🪲
+
+Action · Side-scrolling adventure
+
+## Bug Brawl
+
+A side-scrolling action-adventure game starring a mouse and a Native American girl taking on waves of bugs.
+
+- Team up as a mouse and a Native American girl across side-scrolling action-adventure stages
+- Battle through waves of bugs with responsive mobile controls
+- Built for quick, pick-up-and-play sessions on Android
+
+Action · Android · Free, supported by ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.bugbrawl)
 
 🎹
 
