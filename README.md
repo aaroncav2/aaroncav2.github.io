@@ -1,6 +1,6 @@
-# Fourteen Apps, Fourteen Ways to Learn, Organize, and Create
+# Sixteen Apps, Sixteen Ways to Learn, Organize, and Create
 
-Free apps for Android and Windows by Aaron Cavanaugh: nine games covering cybersecurity, military history, project management, 3D planetary flight combat, biblical grand strategy, arcade monster shooting, multi-perspective sci-fi tunnel racing, one-tap space shooting, and side-scrolling action-adventure, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
+Free apps for Android and Windows by Aaron Cavanaugh: eleven games covering cybersecurity, military history, project management, drone flying, 3D planetary flight combat, a cinematic flight-racing game, biblical grand strategy, arcade monster shooting, multi-perspective sci-fi tunnel racing, one-tap space shooting, and side-scrolling action-adventure, plus two music and audio apps, a visual coding workspace, a ledger and finance suite, and a blue team cybersecurity toolkit.
 
 🛡️
 
@@ -54,6 +54,24 @@ Educational · Rated Everyone · Short rounds for commutes and breaks · Contain
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.yourname.pmppathways)
 
+🚁
+
+Casual · Drone flying game
+
+## Rotor Rush: Drone World Tour
+
+Fly your drone past 40 city skylines, grab what the wind carries, and beat 8 bosses.
+
+- Collect floating items like kites and umbrellas while dodging counter-drone interceptors, nets, gusts, and ground radio jammers, then land on a pad to finish each stage
+- Campaign across 8 world regions with 5 cities each, plus a bonus stage and a boss per region, or pick any city from the level screen
+- Choose from 5 drone airframes and, between stages, pick a perk: Rotor Overdrive, Magnet Field, or EMP Shield
+- Beat 8 aircraft-style bosses, including an attack helicopter, a stealth bomber, and a war airship, by surviving 15 seconds each
+- Easy, Normal, and Hard difficulty; Hard adds missiles and hunter drones
+
+Casual · Android · Works offline · Contains ads
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.rotorrush)
+
 ✈️
 
 Action · 3D planetary flight combat
@@ -70,6 +88,21 @@ Pilot 4 aircraft across 16 alien worlds in 3D planetary flight combat.
 Action · Android · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.strikehorizonzero)
+
+🌠
+
+Racing · Cinematic flight racer
+
+## Slipstream Vanguard
+
+Coming soon: one cinematic flight-racing game that brings the best ideas from Rotor Rush, Horizon Vanguard, and Photon Slipstream together.
+
+- A single game with a Planets/Photons switch, so you can race across planetary worlds or through photon tunnels
+- Six levels, each with its own original soundtrack track
+- Built for high-end graphics on PC, with lower settings for phones
+- Planned for Android and the Microsoft Store
+
+Racing · Android & Windows · In development
 
 📜
 
@@ -94,13 +127,14 @@ Arcade · 3D monster shooter
 
 ## Monster Mayhem 3D
 
-A fast-paced 3D arcade shooter pitting you against waves of monsters across themed worlds.
+A fast-paced 360° 3D horror arcade shooter with 20 monster worlds, 9 rides, and giant bosses.
 
-- Battle through themed worlds including Zombie Graveyard, Dino Jungle, Alien Invasion, Haunted Dollhouse, Bad Clown Carnival, and Mutant Machines
-- Face off against a wide roster of distinct monsters tailored to each environment
-- Built for quick, action-packed arcade sessions on Android
+- Battle through 20 themed 3D worlds, including Zombie Graveyard, Dino Jungle, Alien Invasion, Haunted Dollhouse, Bad Clown Carnival, and Mutant Machines
+- Switch between 9 play styles: on foot, jeeps, boats, roller coasters, hovercrafts, gliders, and jetpacks
+- Take down giant walking bosses, using spread and spray blasters plus two guaranteed tactical nukes per level
+- Easy and Hard difficulty with optional AI Partner or AI Rival modes, a rear-view camera, and a radar; plays offline in portrait and landscape
 
-Arcade · Android · Free, supported by ads
+Arcade · Android · Works offline · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncavanaugh.monstermayhem3d)
 
@@ -127,14 +161,14 @@ Arcade · One-tap space shooter
 
 ## Pulsar Breach
 
-A portrait-mode one-tap black-hole space shooter built around breaking a central core while dodging orbiting threats and bosses.
+A one-tap retro vector orbital shooter: 12 worlds, 12 bosses, Overdrive, and AI.
 
-- Blast through a central core as ships, shapes, and themed bosses emerge from the breach
-- Unlock a lower-left 180° flip control, grab timed 5× cannon pickups, and unleash hold-to-blast overdrive fire
-- Switch manually or shift automatically across multiple visual themes—from neon and chrome to punk and futuristic—each with 3D scrolling space backdrops and distinct audio
-- Play solo or jump into two-player AI rival and co-op modes
+- Tap to fire inward and reverse your orbit; when Overdrive is charged, hold to unleash rapid piercing blasts
+- Unlock a 180° flip warp and grab timed 5× spread-cannon pickups
+- Fight through 12 themed worlds, each with its own ships and six enemy types, plus a multi-phase boss every 5 sectors
+- Play solo, co-op with an AI wingman, or in a live tug-of-war against a rival AI across Slow, Normal, and Fast classes, with procedurally generated synth soundscapes for every world
 
-Arcade · Android · Free, supported by ads
+Arcade · Android · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.pulsarbreach)
 
@@ -142,15 +176,16 @@ Arcade · Android · Free, supported by ads
 
 Action · Side-scrolling adventure
 
-## Bug Brawl
+## Bug Brawl Hullabaloo
 
-A side-scrolling action-adventure game starring a mouse and a Native American girl taking on waves of bugs.
+Team up with Pip and Kaya to bash bugs, beat big bosses, and dance to the beat in a side-scrolling action adventure.
 
-- Team up as a mouse and a Native American girl across side-scrolling action-adventure stages
-- Battle through waves of bugs with responsive mobile controls
-- Built for quick, pick-up-and-play sessions on Android
+- Play as Pip the mouse or Kaya the girl, each with their own moves, while the other fights alongside you
+- Fight swarms of bugs across 19 colorful stages, each ending in a boss: forests, candy lands, reefs, snowy peaks, sky castles, a pumpkin patch, and outer space
+- Try airplane, flying-beetle, and water-slide sections, plus rhythm-based dance halls
+- Collect hats, power-ups, and hidden treasure with simple touch controls, Easy and Hard difficulty, and original cartoon art and music
 
-Action · Android · Free, supported by ads
+Action · Android · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.bugbrawl)
 
@@ -173,17 +208,18 @@ Music & Audio · Android & Windows · Contains ads
 
 🎛️
 
-Music & Audio · Electronic music
+Music & Audio · Four-instrument sample player
 
 ## Tonequad
 
-A mobile electronic music and sound creation app built for hands-on experimentation on Android.
+Four instruments on one clock: orbit, strike pads, loop reel, and step sequencer.
 
-- Designed for fast, tactile electronic music creation and sound design on the go
-- Clean, focused mobile workspace with unobtrusive bottom-only banner ads
-- Built for quick sessions and sketching ideas directly on your phone
+- **Orbit:** Assign sounds to zones on a 16×16 grid and steer a ball across it, so its path, timing, and filters shape the sound
+- **Strike & Reel:** Play 16 tappable pads once, looped, or as an arpeggio, and paint bars across eight independent loop lanes
+- **Cadence:** Build melodies and rhythms in a step sequencer with pitch, formant, and vowel control
+- Import your own samples or use built-in banks for house, dubstep, and drum and bass, then trim, fade, and retune them in the Sample Lab
 
-Music & Audio · Android · Free, supported by ads
+Music & Audio · Android · Works offline · Contains ads
 
 [View on Google Play](https://play.google.com/store/apps/details?id=com.aaroncav2.tonequad)
 
